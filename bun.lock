@@ -42,7 +42,7 @@
         "lacewing": "^3.0.1",
         "mycocepurus-smithii": "^2.0.1",
         "pg": "^8.23.1",
-        "phasmid": "^2.0.1",
+        "phasmid": "^3.0.0",
         "pino": "^10.4.0",
         "pino-pretty": "^13.2.0",
         "repletes": "^1.1.0",
@@ -84,7 +84,7 @@
         "expo-secure-store": "~57.0.4",
         "expo-status-bar": "~57.0.1",
         "firefly-limiter": "^1.0.3",
-        "phasmid": "^2.0.1",
+        "phasmid": "^3.0.0",
         "react": "19.2.3",
         "react-dom": "19.2.3",
         "react-native": "0.86.3",
@@ -1288,7 +1288,7 @@
 
     "pgpass": ["pgpass@1.0.5", "", { "dependencies": { "split2": "^4.1.0" } }, "sha512-FdW9r/jQZhSeohs1Z3sI1yxFQNFvMcnmfuj4WBMUTxOrAyLMaTcE1aAMBiTlbMNaXvBCQuVi0R7hd8udDSP7ug=="],
 
-    "phasmid": ["phasmid@2.0.1", "", {}, "sha512-WRcoqIRH5n212JShjd+f7tEZmrw0hiGNHUF0trE0RGwQ6lYco+6Zh8PL+h+1CQHZaNE1zAAu24Y938+aVbdrpg=="],
+    "phasmid": ["phasmid@3.0.0", "", {}, "sha512-QwP3m0LyrZnlY6gyrvuFFd5zY8UTruXXKfBGl4XegPsc2EraCEco+YIkcDoNtXQtwDSIKRH8lEjdD/qYDSylfQ=="],
 
     "picocolors": ["picocolors@1.1.1", "", {}, "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="],
 

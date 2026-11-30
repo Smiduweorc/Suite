@@ -40,7 +40,7 @@
 		"lacewing": "^3.0.1",
 		"mycocepurus-smithii": "^2.0.1",
 		"pg": "^8.23.1",
-		"phasmid": "^2.0.1",
+		"phasmid": "^3.0.0",
 		"pino": "^10.4.0",
 		"pino-pretty": "^13.2.0",
 		"repletes": "^1.1.0"

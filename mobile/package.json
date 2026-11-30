@@ -9,7 +9,7 @@
 		"expo-secure-store": "~57.0.4",
 		"expo-status-bar": "~57.0.1",
 		"firefly-limiter": "^1.0.3",
-		"phasmid": "^2.0.1",
+		"phasmid": "^3.0.0",
 		"react": "19.2.3",
 		"react-dom": "19.2.3",
 		"react-native": "0.86.3",
