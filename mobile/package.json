@@ -8,7 +8,7 @@
 		"expo-crypto": "~57.0.3",
 		"expo-secure-store": "~57.0.4",
 		"expo-status-bar": "~57.0.1",
-		"firefly-limiter": "^1.0.3",
+		"firefly-limiter": "^1.0.5",
 		"phasmid": "^3.0.0",
 		"react": "19.2.3",
 		"react-dom": "19.2.3",
