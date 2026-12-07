@@ -33,9 +33,9 @@
 		"prepare": "lefthook install"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.9",
-		"@commitlint/cli": "^21.2.4",
-		"@commitlint/config-conventional": "^21.2.4",
+		"@biomejs/biome": "^2.6.10",
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-conventional": "^21.3.0",
 		"lefthook": "^2.2.4",
 		"typescript": "^5.9.3"
 	},
