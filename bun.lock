@@ -45,7 +45,7 @@
         "phasmid": "^3.0.0",
         "pino": "^10.4.0",
         "pino-pretty": "^13.2.0",
-        "repletes": "^1.1.0",
+        "repletes": "^2.0.1",
       },
       "devDependencies": {
         "@electric-sql/pglite": "^0.6.1",
@@ -1366,7 +1366,7 @@
 
     "regjsparser": ["regjsparser@0.13.4", "", { "dependencies": { "jsesc": "~3.1.0" }, "bin": { "regjsparser": "bin/parser" } }, "sha512-EWV80YgFaVgFrjGCAsV7oybp4GOxbls5RzBg8OB0nKEVXsBJR1JlV8Di1JhCROg3MzTfe1RI8yitIm1eOs68iA=="],
 
-    "repletes": ["repletes@1.1.0", "", {}, "sha512-BeZ3LKVOVIJ0bTlNZVRwuwfOgwduB1eOoYAbKnxr7FJj1ypMOU6ZMCaaU7mJ/Sm3PKPzeko3Q/EWa6MPqC2/mA=="],
+    "repletes": ["repletes@2.0.1", "", {}, "sha512-TkZdde1jRycMLVelgLOEZVNpk/yT3fNpXP7eat8a39d8StEGGGrJZfJcdLtqyKtYgViXcyrkZoR7esd/tk6DUw=="],
 
     "require-directory": ["require-directory@2.1.1", "", {}, "sha512-fGxEI7+wsG9xrvdjsrlmL22OMTTiHRwAMroiEeMgq8gzoLC/PQr7RsRDSTLUg/bZAZtF+TVIkHc6/4RIKrui+Q=="],
 
