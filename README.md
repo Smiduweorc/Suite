@@ -20,7 +20,7 @@ antlion (DPoP for lacewing) is optional and not used here.
 Needs Bun and Docker. Run `bun install`, copy each `.env.example` to `.env` in
 `frontend/`, `mobile/` and `backend/`, and set `JWT_SECRET` in `backend/.env` with
 `openssl rand -base64 48`. lacewing entropy-checks it, so a passphrase you typed yourself
-refuses to boot. Then `bun run db:up` (Postgres 17 and Redis 8), `bun run db:migrate`,
+refuses to boot. Then `bun run db:up` (Postgres 19 and Redis 8), `bun run db:migrate`,
 `bun run db:seed`, and `bun run dev`. The seed creates `alice@example.com` (admin) and
 `bob@example.com`, both with password `password123`. `bun run mobile` starts the Expo dev
 server.
@@ -154,7 +154,7 @@ bun run test:integration   # about 6s, 5 of them waiting on statement_timeout
 Each run creates its own database, migrates it from `backend/drizzle` and drops it
 afterwards; in Redis it writes under its own key prefix and deletes only that. With a URL
 unset, the tests that need it are skipped, and under CI that is an error. CI runs them
-against Postgres 17 and Redis 8, and also builds the backend image, checks it contains no
+against Postgres 19 and Redis 8, and also builds the backend image, checks it contains no
 `.env`, tests or `.git` and does not run as root, then boots it and calls `/health`.
 
 ## Environment

@@ -72,7 +72,7 @@ export function FeedScreen() {
 				</View>
 			}
 			ListEmptyComponent={
-				feed ? <Text style={styles.muted}>Nothing published yet.</Text> : null
+				feed ? <Text style={styles.muted}>Nothing published yet.</Text> : undefined
 			}
 			renderItem={({ item }) => (
 				<Card>
