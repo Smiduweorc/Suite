@@ -26,7 +26,7 @@ updates:
       commitlint:
         patterns: ["@commitlint/*"]
     ignore:
-      # Pinned to the Node major the project targets (lacewing requires Node 24).
+      # Pinned to the Node major the project targets (lacewing requires Node 26).
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
       # Pinned to the major openapi-typescript depends on (api-client/tools/generator/document.ts).

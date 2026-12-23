@@ -13,10 +13,10 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-# What backend/Dockerfile runs (oven/bun:1.3-alpine). setup-bun resolves "1.3.x" to the
-# newest 1.3 release, which is what that tag points at. Change the two together.
+# What backend/Dockerfile runs (oven/bun:1.5-alpine). setup-bun resolves "1.5.x" to the
+# newest 1.5 release, which is what that tag points at. Change the two together.
 env:
-  BUN_VERSION: 1.3.x
+  BUN_VERSION: 1.5.x
 
 jobs:
   check:
@@ -57,7 +57,7 @@ jobs:
     timeout-minutes: 10
     services:
       postgres:
-        image: postgres:17-alpine
+        image: postgres:19-alpine
         env:
           POSTGRES_USER: bevd
           POSTGRES_PASSWORD: bevd
@@ -191,7 +191,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      CEPHALOTE_VERSION: 0.1.0
+      CEPHALOTE_VERSION: 0.2.2
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
